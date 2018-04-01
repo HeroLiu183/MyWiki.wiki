@@ -1,2 +1,2 @@
 # Visual Studio 2017
-1. How to solve the problem that MVC template can not be found when creating a new project.
+* [How to solve the problem that MVC template can not be found when creating a new project](https://github.com/HeroLiu183/MyWiki/wiki/How-to-solve-the-problem-that-MVC-template-can-not-be-found-when-creating-a-new-project)
