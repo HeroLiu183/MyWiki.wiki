@@ -26,15 +26,20 @@ There's two ways to install npm packages for your porject
 
      ![](https://github.com/HeroLiu183/MyWiki/blob/master/IntroductionOfNpm/install_loadash.png)
 
-2. Manage packages with package.json file: you need create `package.json` file and add project name and version
+2. Manage packages with package.json file: 
+   * you need create `package.json` file and add project name and version
 
      ![](https://github.com/HeroLiu183/MyWiki/blob/master/IntroductionOfNpm/createPackageJsonFile.png) 
 
-then run `npm install ${package_name} --save`, will crate `package.json` file, which record the package dependency of project. the benefit use pagckage.json manage your package dependency is others can easy to restore you project on their own environments by `mpn install`.
+   * then run `npm install ${package_name} --save`, will crate `package.json` file, which record the package dependency of project. 
 
-   ![](https://github.com/HeroLiu183/MyWiki/blob/master/IntroductionOfNpm/install_loadash.png)
+     ![](https://github.com/HeroLiu183/MyWiki/blob/master/IntroductionOfNpm/install_loadash.png)
 
-   ![](https://github.com/HeroLiu183/MyWiki/blob/master/IntroductionOfNpm/packageUpdated.png)
+   * then it will update `package.json` file.
+
+     ![](https://github.com/HeroLiu183/MyWiki/blob/master/IntroductionOfNpm/packageUpdated.png)
+
+   * the benefit use pagckage.json manage your package dependency is others can easy to restore you project on their own environments by `mpn install`.
 
 more detail([npm website](https://docs.npmjs.com/getting-started/installing-npm-packages-locally))
 
