@@ -13,6 +13,7 @@
         node -v
         npm -v
 2. To update npm with following command
+
         npm install npm@latest -g
 
 
