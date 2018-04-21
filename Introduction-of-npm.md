@@ -16,7 +16,27 @@
 
         npm install npm@latest -g
 
+# Install npm package locally 
+There's two ways to install npm packages for your porject
 
+1. Install package directly for you project: run `npm install ${package_name}` command in your project directory. after install npm will create a new folder `/node_moules`, and it will contain loadash folder shows as following
+
+        cd C:/Lab/my_project
+        npm install loadash
+
+     ![](https://github.com/HeroLiu183/MyWiki/blob/master/IntroductionOfNpm/install_loadash.png)
+
+2. Manage packages with package.json file: you need create `package.json` file and add project name and version
+
+     ![](https://github.com/HeroLiu183/MyWiki/blob/master/IntroductionOfNpm/createPackageJsonFile.png) 
+
+then run `npm install ${package_name} --save`, will crate `package.json` file, which record the package dependency of project. the benefit use pagckage.json manage your package dependency is others can easy to restore you project on their own environments by `mpn install`.
+
+   ![](https://github.com/HeroLiu183/MyWiki/blob/master/IntroductionOfNpm/install_loadash.png)
+
+   ![](https://github.com/HeroLiu183/MyWiki/blob/master/IntroductionOfNpm/packageUpdated.png)
+
+more detail([npm website](https://docs.npmjs.com/getting-started/installing-npm-packages-locally))
 
 # Reference
 [npm official site](https://docs.npmjs.com/getting-started/what-is-npm)
