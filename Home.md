@@ -3,5 +3,5 @@
 
 # Packaging Services
 ### JavaScript
-* [Introduction fo npm(I)](https://github.com/HeroLiu183/MyWiki/wiki/Introduction-of-npm-(I))
+* [Introduction of npm](https://github.com/HeroLiu183/MyWiki/wiki/Introduction-of-npm)
 
