@@ -39,7 +39,7 @@ There's two ways to install npm packages for your porject
 
      ![](https://github.com/HeroLiu183/MyWiki/blob/master/IntroductionOfNpm/packageUpdated.png)
 
-   * the benefit use pagckage.json manage your package dependency is that, others can reproduce your project on their own environments by `mpn install`.
+   * the benefit use pagckage.json manage your package dependency is that, others can reproduce your project on their own environments by `npm install`.
 
 more detail([npm website](https://docs.npmjs.com/getting-started/installing-npm-packages-locally))
 
