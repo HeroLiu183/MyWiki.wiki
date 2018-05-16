@@ -2,7 +2,7 @@ AgileTour Taipei Notes
 
 ### 1.Quality is the value for someone who matters. Those will help us to alignment our expectation of quality.
 But yet we still do not know the exact quality of produ.cts, so that we need explore the quality of product.
-### 2. In Sprint we may focus on the acceptance criteria of items, but we should have a big picture of hole system, we should know the effects of our new items, will them increase our tech debt or the risk to the system. 
+### 2. In Sprint we may focus on the acceptance criteria of items, ### but we should have a big picture of hole system, we should know the effects of our new items, will them increase our tech debt or the risk to the system. 
 
 ### 3. Meaning of "Test early", not just put the tester in the cross functional team early, the exact meaning is "We know the quality of product in every phases"
 ### 4. To know the quality in every phases, need awareness and skill about the quality.
