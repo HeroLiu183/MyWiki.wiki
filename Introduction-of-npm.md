@@ -27,7 +27,10 @@ There's two ways to install npm packages for your porject
      ![](https://github.com/HeroLiu183/MyWiki/blob/master/IntroductionOfNpm/install_loadash.png)
 
 2. Manage packages with package.json file: 
-   * you need create `package.json` file and add project name and version
+   * you need create `package.json` and add project name and version in two ways
+      1. Just create a file then named `package.json` init it wiht project name and version.
+      2. Run a CLI command, then it will help you create `package.json` file.
+      * npm init
 
      ![](https://github.com/HeroLiu183/MyWiki/blob/master/IntroductionOfNpm/createPackageJsonFile.png) 
 
