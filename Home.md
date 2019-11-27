@@ -1,5 +1,5 @@
 # Intellij
-* [Create base java project Hello World]()
+* [Create base Java project Hello World]()
 # Visual Studio 2017
 * [How to solve the problem that MVC template can not be found when creating a new project](https://github.com/HeroLiu183/MyWiki/wiki/How-to-solve-the-problem-that-MVC-template-can-not-be-found-when-creating-a-new-project)
 
